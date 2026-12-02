@@ -1,0 +1,465 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Tahoma, sans-serif;
+    background-color: #070707;
+    color: #e5e7eb;
+}
+
+/* =========================
+   CV
+   ========================= */
+
+.cv {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 1100px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: row-reverse;
+    background-color: #111111;
+    border: 1px solid #3B3324;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+/* =========================
+   Sidebar
+   ========================= */
+
+.sidebar {
+    width: 30%;
+    background-color: #0d0d0d;
+    border-left: 1px solid #3B3324;
+    color: #E8D19A;
+    padding: 30px 25px;
+    direction: rtl;
+    flex-shrink: 0;
+    border-radius: 5px;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.profile img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #facc15;
+    box-shadow: 0 4px 15px rgba(250, 204, 21, 0.25);
+    margin-bottom: 15px;
+    max-width: 100%;
+    transition: 0.5s;
+}
+
+img:hover {
+    transform: translateY(-5px);
+    border-radius: 10%;
+    border: #C9A24D 3px solid;
+    padding: 5px;
+    width: 800px;
+    height: 400px;
+    text-align: center;
+}
+
+.profile h1 {
+    font-size: 24px;
+    color: #facc15;
+    margin-bottom: 8px;
+    word-break: break-word;
+}
+
+.profile p {
+    font-size: 15px;
+    color: #E8D19A;
+    line-height: 1.6;
+}
+
+/* =========================
+   Sidebar Sections
+   ========================= */
+
+.sidebar section {
+    margin-bottom: 30px;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    color: #C9A24D;
+    border-bottom: 2px ridge #3B3324;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+.sidebar p {
+    font-size: 14px;
+    color: #e5e7eb;
+    line-height: 1.8;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #e5e7eb;
+    line-height: 1.6;
+}
+
+#qr {
+    background-color: #161616;
+    padding: 10px;
+    border: double #C9A24D 6px;
+    margin-right: 25%;
+    border-radius: 25px;
+}
+
+/* =========================
+   Main Content
+   ========================= */
+
+.content {
+    width: 70%;
+    padding: 40px 35px;
+    direction: rtl;
+    min-width: 0;
+}
+
+.content section {
+    margin-bottom: 35px;
+}
+
+.content h2 {
+    font-size: 22px;
+    color: #facc15;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #C9A24D;
+}
+
+.content p {
+    line-height: 1.8;
+    font-size: 15px;
+    color: #cbd5e1;
+    overflow-wrap: anywhere;
+}
+
+/* =========================
+   Experience
+   ========================= */
+
+.job {
+    margin-bottom: 25px;
+}
+
+.job h3 {
+    font-size: 18px;
+    color: #E8D19A;
+    margin-bottom: 5px;
+    line-height: 1.5;
+}
+
+.job h4 {
+    color: #C9A24D;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.job ul {
+    padding-right: 20px;
+}
+
+.job li {
+    line-height: 1.8;
+    color: #e5e7eb;
+    margin-bottom: 5px;
+}
+
+.date {
+    font-size: 14px !important;
+    color: #8F7134;
+    margin-bottom: 8px;
+}
+
+/* =========================
+   Education & Courses
+   ========================= */
+
+.education h3 {
+    color: #E8D19A;
+    margin-bottom: 5px;
+}
+
+.courses ul {
+    padding-right: 20px;
+}
+
+.courses li {
+    margin-bottom: 8px;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+/* =====================================================
+   Tablet
+   ===================================================== */
+
+@media (max-width: 900px) {
+    .cv {
+        width: 100%;
+        margin: 0;
+        min-height: 100vh;
+        border-radius: 0;
+    }
+
+    .sidebar {
+        width: 32%;
+        padding: 25px 18px;
+    }
+
+    .content {
+        width: 68%;
+        padding: 30px 25px;
+    }
+
+    .profile img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .profile h1 {
+        font-size: 21px;
+    }
+
+    .sidebar h2 {
+        font-size: 17px;
+    }
+
+    .sidebar p,
+    .sidebar li {
+        font-size: 13px;
+    }
+
+    .content h2 {
+        font-size: 20px;
+    }
+
+    .content p,
+    .content li {
+        font-size: 14px;
+    }
+}
+
+/* =====================================================
+   Mobile
+   ===================================================== */
+
+@media (max-width: 700px) {
+    body {
+        background-color: #111111;
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .cv {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        overflow: visible;
+        box-shadow: none;
+        border: none;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 30px 20px;
+        text-align: center;
+        border-left: none;
+        border-bottom: 1px solid #3B3324;
+    }
+
+    .profile {
+        margin-bottom: 30px;
+    }
+
+    .profile img {
+        width: 120px;
+        height: 120px;
+        margin-bottom: 12px;
+    }
+
+    .profile h1 {
+        font-size: 27px;
+        margin-bottom: 7px;
+    }
+
+    .profile p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .sidebar section {
+        margin-bottom: 25px;
+    }
+
+    .sidebar h2 {
+        font-size: 19px;
+        margin-bottom: 12px;
+    }
+
+    .sidebar p {
+        font-size: 15px;
+        line-height: 1.8;
+        overflow-wrap: anywhere;
+    }
+
+    .sidebar ul {
+        padding: 0;
+    }
+
+    .sidebar li {
+        font-size: 15px;
+        line-height: 1.7;
+        margin-bottom: 8px;
+    }
+
+    .content {
+        width: 100%;
+        max-width: 100%;
+        padding: 30px 20px;
+        min-width: 0;
+    }
+
+    .content section {
+        margin-bottom: 30px;
+    }
+
+    .content h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+        padding-bottom: 8px;
+    }
+
+    .content h3 {
+        font-size: 19px;
+        line-height: 1.5;
+    }
+
+    .content h4 {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .content p {
+        font-size: 16px;
+        line-height: 1.9;
+        overflow-wrap: anywhere;
+    }
+
+    .job {
+        margin-bottom: 30px;
+    }
+
+    .job ul {
+        padding-right: 20px;
+    }
+
+    .job li {
+        font-size: 15px;
+        line-height: 1.8;
+        margin-bottom: 7px;
+    }
+
+    .date {
+        font-size: 14px !important;
+    }
+
+    .courses li {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+}
+
+/* =====================================================
+   Small Mobile
+   ===================================================== */
+
+@media (max-width: 400px) {
+    .sidebar {
+        padding: 25px 15px;
+    }
+
+    .profile img {
+        width: 105px;
+        height: 105px;
+    }
+
+    .profile h1 {
+        font-size: 24px;
+    }
+
+    .content {
+        padding: 25px 15px;
+    }
+
+    .content h2 {
+        font-size: 20px;
+    }
+
+    .content h3 {
+        font-size: 18px;
+    }
+
+    .content p,
+    .content li {
+        font-size: 15px;
+    }
+}
+
+/* =========================
+   Print
+   ========================= */
+
+@media print {
+    body {
+        background-color: white;
+        color: #111;
+    }
+
+    .cv {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        box-shadow: none;
+        background-color: white;
+        border: none;
+    }
+
+    .sidebar {
+        background-color: #111111;
+        color: #E8D19A;
+    }
+
+    .content h2, .job h3, .job h4, .education h3 {
+        color: #111111;
+        border-color: #C9A24D;
+    }
+
+    .content p, .job li, .courses li {
+        color: #222222;
+    }
+}
